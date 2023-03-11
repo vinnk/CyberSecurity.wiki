@@ -13,7 +13,7 @@ Sets: how packets exchange information through the web.
 
 TCP/IP is unpatented and, as a result, is not controlled by any single company.
 
-Layers: 1.link
+Layers: 1.link        (ARP)
         2.network     (IPv4)
         3.transport   (UDP: unstable, TCP: )
         4.application (DNS, HTTP, FTP, SMTP, TELNET)
