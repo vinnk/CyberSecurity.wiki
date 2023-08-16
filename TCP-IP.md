@@ -20,10 +20,10 @@ Layers: 1.link        (ARP)
 
 Advantages:
 
-1. Indestry standard
+1. Industry standard
 2. Open protocol (unpatented)
-3. Assignes IPaddress
-4. Assignes domain namesto sites
+3. Assignes IP-address
+4. Assignes domain names to sites
 5. Scalable
 
 Disadvantages:
